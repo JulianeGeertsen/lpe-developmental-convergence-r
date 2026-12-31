@@ -1,6 +1,6 @@
 # Lexical Processing Efficiency in Early Language Acquisition
 
-Secondary longitudinal re-analysis of developmental convergence in early word recognition (19 to 31 months) based on data from the **Language 0-5 Project** (Rowland et al., 2018) and **Peter et al. (2019)**. Originally written as a term paper for the *Quantitative Data Using R* seminar (Methods module, M.A. Linguistics, Heinrich Heine University Düsseldorf, Summer Term 2024; submitted April 2026)[cite: 3, 5, 28].
+Secondary longitudinal re-analysis of developmental convergence in early word recognition (19 to 31 months) based on data from the **Language 0-5 Project** (Rowland et al., 2018) and **Peter et al. (2019)**. Originally written as a term paper for the *Quantitative Data Using R* seminar (Methods module, M.A. Linguistics, Heinrich Heine University Düsseldorf, Summer Term 2024; submitted April 2026).
 
 ## Overview
 This repository contains the R analysis script for evaluating whether infants with lower baseline lexical processing accuracy at 19 months exhibit catch-up growth relative to higher-performing peers by 31 months (Convergence Hypothesis vs. Matthew Effect).
